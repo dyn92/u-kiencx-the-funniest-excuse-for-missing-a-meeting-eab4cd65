@@ -13,6 +13,7 @@ ENTRY = (
 
 
 def main():
+    # Gate guard: one sentence, 20 words, 116 of 150 characters.
     assert "\n" not in ENTRY and 1 <= len(ENTRY) <= 150 and ENTRY.strip()
     assert len(ENTRY.replace("—", " ").split()) <= 20
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
